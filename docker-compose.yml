@@ -1,0 +1,11 @@
+services:
+  leaguefy-gateway:
+    container_name: leaguefy-gateway
+    build:
+      context: .
+      target: development
+    ports:
+      - "8000:3000"
+    volumes:
+      - .:/usr/src/app
+      - /usr/src/app/node_modules
