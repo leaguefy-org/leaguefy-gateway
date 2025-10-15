@@ -1,5 +1,6 @@
 # 1. Base Stage
 FROM node:20-alpine AS base
+RUN apk add --no-cache git
 WORKDIR /usr/src/app
 COPY package.json yarn.lock ./
 
